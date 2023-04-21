@@ -1,0 +1,1 @@
+<img src="https://github.com/vishwanathankalgi/kle/blob/main/20230214_84412AMByGPSMapCamera.jpg"/>
